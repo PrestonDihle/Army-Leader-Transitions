@@ -1,5 +1,7 @@
 # Army Leader Transitions — First 100 Days
 
+**Live site:** https://prestondihle.github.io/Army-Leader-Transitions/
+
 A static, single-page web app that helps Army leaders plan a leadership transition,
 tailored by **echelon** (Platoon → Company → Battalion → Brigade) and **position**
 (CDR, CSM, 1SG, XO, S3, OPS SGM, PL, PSG), for both the job you're **taking** and the
