@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Army Leader Transitions — First 100 Days</title>
+  <meta name="description" content="A planning workspace for Army leadership transitions, tailored by position and echelon. Built on Army doctrine, CALL lessons learned, and 'The First 90 Days'." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- OPSEC / classification banner -->
+  <div class="opsec" id="opsec">
+    <strong>UNCLASSIFIED</strong> · This is a personal planning aid built on publicly releasable doctrine.
+    Everything you type stays in <strong>this browser</strong> — nothing is uploaded.
+    Do <strong>not</strong> enter CUI, PII, or classified information.
+  </div>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="btn btn-light btn-sm nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      <div class="brand">
+        <span class="mark">LT</span>
+        <span>Army Leader Transitions<small>First 100 Days · doctrine + The First 90 Days</small></span>
+      </div>
+      <span class="spacer"></span>
+      <div class="topbar-actions">
+        <span class="save-dot no-print" id="saveDot" title="Your work auto-saves on this device">Saved on device</span>
+        <button class="btn btn-light btn-sm no-print" id="btnExport">Export</button>
+        <button class="btn btn-light btn-sm no-print" id="btnImport">Import</button>
+        <button class="btn btn-light btn-sm no-print" id="btnPrint">Print</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Context selector -->
+  <div class="ctxbar no-print">
+    <div class="ctxbar-inner">
+      <div class="field">
+        <label for="ctxLevel">Echelon</label>
+        <select id="ctxLevel"></select>
+      </div>
+      <div class="field">
+        <label for="ctxPosition">Position</label>
+        <select id="ctxPosition"></select>
+      </div>
+      <div class="field">
+        <label for="ctxDirection">Transition</label>
+        <select id="ctxDirection"></select>
+      </div>
+      <div class="ctx-summary" id="ctxSummary"></div>
+    </div>
+  </div>
+
+  <!-- Main layout -->
+  <div class="layout">
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+    <main class="view" id="view"></main>
+  </div>
+
+  <footer class="foot">
+    <p><strong>Sources:</strong> Army Leader Transitions Handbook · CALL 22-619 <em>Company Leadership: The First 100 Days</em> ·
+       CALL <em>XO/S-3 First 100 Days</em> · CALL 25-11 <em>Platoon Leadership: The First 100 Days</em> ·
+       CALL 26-1127 <em>Leveraging CSMs &amp; Ops SGMs</em> · CALL 26-1082 <em>Optimizing Army Leader Changeover</em> ·
+       and frameworks from Michael D. Watkins, <em>The First 90 Days</em> (Harvard Business Review Press), cited and adapted, not reproduced.</p>
+    <p class="no-print">A personal, unofficial planning aid. Not an official Army product. Verify everything against current regulations and your chain of command.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <input type="file" id="importFile" accept="application/json" style="display:none" />
+
+  <!-- Scripts (plain, no build step) -->
+  <script src="js/model.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/prompts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

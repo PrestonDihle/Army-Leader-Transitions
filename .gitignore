@@ -1,0 +1,11 @@
+# OS / filesystem cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Claude Code local preview config (machine-specific python path)
+.claude/
